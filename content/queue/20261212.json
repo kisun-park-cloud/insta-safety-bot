@@ -1,0 +1,135 @@
+{
+  "date": "20261212",
+  "category": "home_electrical",
+  "research": {
+    "topic": "전기레인지(인덕션·하이라이트) 화재 현황과 예방 습관·리콜 확인",
+    "key_facts": [
+      "정책브리핑 정책기자단 기사(2026.10.26.)가 인용한 국가기술표준원·소방청·한국소비자원 2026년 9월 발표: 전기레인지 관련 화재 2023년 350건, 2024년 369건, 2025년 434건으로 증가, 2026년 8월까지 257건",
+      "원인: 음식물 조리 중 435건(35%), 사용 부주의 322건(26%), 가연물 근접 312건(25%). 음식물 조리와 가연물 방치 등을 포함한 소비자 부주의 관련 화재가 전체의 88%, 1,242건",
+      "수칙: 종이와 천 등 가연물을 가까이 두지 않기, 상판은 조리 후에도 뜨거울 수 있고 잘못된 조작으로 화구가 켜질 수 있어 물건 올려두는 공간으로 쓰지 않기, 조리할 때 자리를 오래 비우지 않기",
+      "국가기술표준원·소방청·한국소비자원 권고: 잠금 기능을 활용해 반려동물 등에 의한 오작동 예방. 조리 후 화력만 '0'으로 낮추지 말고 전원이 실제로 종료됐는지 확인, 제품 사용 설명서 확인",
+      "인덕션은 자기장으로 용기 자체를 가열해 자성이 있는 인덕션 사용 가능 용기 필요(한국소비자원). 'IH' 또는 인덕션 사용 가능 표시 확인, 제조사 안내 조리용기 기준 따르기",
+      "일부 전기레인지 리콜: 모델명과 제조 연월을 함께 확인, 리콜 대상이면 사용 중지 후 안전조치. 제품안전정보센터(www.safetykorea.kr)에서 리콜 여부 확인 가능 (특정 업체·모델명은 게시물에서 생략)"
+    ],
+    "legal_refs": [],
+    "sources": [
+      {
+        "title": "인덕션도 '짝'이 있다…주방의 안전 위한 조리도구 꼼꼼히 확인(2026.10.26., 정책기자단, 국가기술표준원·소방청·한국소비자원 2026.9. 발표 자료 인용)",
+        "url": "https://www.korea.kr/news/reporterView.do?newsId=148974240",
+        "publisher": "대한민국 정책브리핑"
+      }
+    ]
+  },
+  "post": {
+    "category": "home_electrical",
+    "title": "인덕션 위에 물건을?",
+    "subtitle": "전기레인지 화재 예방 습관과 리콜 확인",
+    "cover_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(320 400) scale(1.0)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(250 340) scale(0.9)\"><rect x=\"-40\" y=\"-30\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#FFF3BF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -10 H26 M-26 6 H16\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(400 340) scale(0.8)\"><rect x=\"-46\" y=\"-36\" width=\"92\" height=\"72\" rx=\"10\" fill=\"#FF8787\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-46 -10 H46 M-46 10 H46\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(330 230) scale(0.6)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(680 360) scale(0.7)\"><path d=\"M-80 -40 H80 L70 0 H-70 Z\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 -30 H170\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-30\" y=\"-30\" width=\"60\" height=\"22\" rx=\"6\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 -25 V-13 M2 -25 V-13 M14 -25 V-13 M2 -19 H14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 140) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 150) scale(1.0)\"><path d=\"M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+    "slides": [
+      {
+        "heading": "전기레인지 화재 늘었다",
+        "body": [
+          "2023년 350건 → 2024년 369건 → 2025년 434건",
+          "2026년도 8월까지 257건",
+          "(국표원 등 2026.9. 발표, 정책브리핑 기사 인용)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"140\" y=\"140\" width=\"300\" height=\"220\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"170\" y=\"218.0\" width=\"44\" height=\"112.0\" rx=\"6\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"232\" y=\"211.6\" width=\"44\" height=\"118.4\" rx=\"6\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"294\" y=\"190.79999999999998\" width=\"44\" height=\"139.20000000000002\" rx=\"6\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"356\" y=\"248.39999999999998\" width=\"44\" height=\"81.60000000000001\" rx=\"6\" fill=\"#FFA8A8\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(650 420) scale(0.6)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 150) scale(0.6)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "원인은 사용 습관",
+        "body": [
+          "같은 발표: 소비자 부주의 관련 88%(1,242건)",
+          "음식물 조리 중 435건, 사용 부주의 322건",
+          "가연물 근접 312건"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(280 260) scale(1.3)\"><path d=\"M0 0 L0.0 -90.0 A90 90 0 1 1 -61.6 -65.6 Z\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"4\"/><path d=\"M0 0 L-61.6 -65.6 A90 90 0 0 1 -0.0 -90.0 Z\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/></g><g transform=\"translate(640 420) scale(0.6)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(560 330) scale(0.6)\"><path d=\"M0 30 q-34 -20 -14 -60 q6 18 16 16 q-6 -24 14 -40 q30 36 12 68 q-10 18 -28 16z\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"4\"/></g><g transform=\"translate(800 150) scale(0.6)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "조리 중엔 자리 지키기",
+        "body": [
+          "'음식물 조리 중' 화재가 가장 많아요",
+          "조리할 때 자리를 오래 비우지 않기"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 420) scale(0.9)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(240 375) scale(0.7)\"><path d=\"M-80 -40 H80 L70 0 H-70 Z\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 -30 H170\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(650 445) scale(0.85)\"><rect x=\"-34\" y=\"-42\" width=\"28\" height=\"42\" rx=\"10\" fill=\"#4C6EF5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"6\" y=\"-42\" width=\"28\" height=\"42\" rx=\"10\" fill=\"#4C6EF5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-38 -100 Q-80 -90 -96 -120\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"22\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-38 -100 Q-80 -90 -96 -120\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 -100 Q70 -80 70 -60\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"22\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 -100 Q70 -80 70 -60\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-44\" y=\"-118\" width=\"88\" height=\"82\" rx=\"24\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-30\" y=\"-100\" width=\"60\" height=\"64\" rx=\"10\" fill=\"#FFA8A8\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-185\" r=\"68\" fill=\"#FFD8B5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-66 -200 Q-60 -262 0 -258 Q60 -262 66 -200 Q40 -230 0 -226 Q-40 -230 -66 -200Z\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-22.0\" cy=\"-178\" r=\"9.0\" fill=\"#22304A\"/><circle cx=\"22.0\" cy=\"-178\" r=\"9.0\" fill=\"#22304A\"/><circle cx=\"-19.0\" cy=\"-181.0\" r=\"3.5\" fill=\"#FFFFFF\"/><circle cx=\"25.0\" cy=\"-181.0\" r=\"3.5\" fill=\"#FFFFFF\"/><ellipse cx=\"-34.0\" cy=\"-162.0\" rx=\"10.0\" ry=\"6.0\" fill=\"#FFA8B8\"/><ellipse cx=\"34.0\" cy=\"-162.0\" rx=\"10.0\" ry=\"6.0\" fill=\"#FFA8B8\"/><path d=\"M-12.0 -162.0 q12.0 14.0 24.0 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M560 250 q-20 -20 -40 0 M560 280 q-30 -26 -60 0\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(800 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "상판은 비워 두기",
+        "body": [
+          "종이·천 등 불붙기 쉬운 물건은 멀리",
+          "상판을 물건 올려두는 곳으로 쓰지 않기",
+          "끈 뒤에도 뜨겁고, 잘못 눌러 켜질 수 있어요"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(320 420) scale(1.0)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M120 360 H520\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"0\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(720 330) scale(0.9)\"><rect x=\"-40\" y=\"-30\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#FFF3BF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -10 H26 M-26 6 H16\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 400) scale(0.7)\"><rect x=\"-46\" y=\"-36\" width=\"92\" height=\"72\" rx=\"10\" fill=\"#FF8787\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-46 -10 H46 M-46 10 H46\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M560 380 H660\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M644 368 L660 380 L644 392\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(800 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "잠금·완전 종료 확인",
+        "body": [
+          "잠금 기능으로 반려동물 등 오작동 예방",
+          "화력 '0'에서 끝내지 말고 전원 종료 확인",
+          "제품 사용 설명서도 한 번 확인"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(320 420) scale(1.0)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><path d=\"M150 -54 V-64 q0 -12 10 -12 q10 0 10 12 V-54\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"146\" y=\"-56\" width=\"28\" height=\"22\" rx=\"4\" fill=\"#51CF66\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(320 250) scale(1.0)\"><circle r=\"40\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -22 V0 M-16 -14 A22 22 0 1 0 16 -14\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(680 400) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"60\" ry=\"40\" fill=\"#FFA94D\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"-40\" r=\"30\" fill=\"#FFA94D\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M30 -62 l6 -24 l14 18 M60 -66 l10 -22 l8 22\" fill=\"#FFA94D\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"-44\" r=\"4\" fill=\"#22304A\"/><circle cx=\"62\" cy=\"-44\" r=\"4\" fill=\"#22304A\"/><path d=\"M-60 0 q-40 -10 -30 -50\" fill=\"none\" stroke=\"#FFA94D\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 150) scale(1.0)\"><path d=\"M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "인덕션 용기 확인",
+        "body": [
+          "인덕션엔 바닥에 자성 있는 적합한 용기 사용",
+          "'IH'·인덕션 사용 가능 표시 확인",
+          "제조사 안내 조리용기 기준 따르기"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(330 430) scale(0.9)\"><rect x=\"-200\" y=\"-60\" width=\"400\" height=\"60\" rx=\"14\" fill=\"#22304A\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-90\" cy=\"-30\" r=\"20\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"-30\" r=\"24\" fill=\"none\" stroke=\"#495057\" stroke-width=\"6\"/><rect x=\"120\" y=\"-48\" width=\"60\" height=\"18\" rx=\"6\" fill=\"#495057\"/><rect x=\"-220\" y=\"0\" width=\"440\" height=\"40\" rx=\"8\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(300 390) scale(1.0)\"><path d=\"M-80 -40 H80 L70 0 H-70 Z\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M80 -30 H170\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"14\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-30\" y=\"-30\" width=\"60\" height=\"22\" rx=\"6\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-10 -25 V-13 M2 -25 V-13 M14 -25 V-13 M2 -19 H14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(660 300) scale(1.2)\"><circle r=\"34\" fill=\"#E7F5FF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 24 L56 56\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "리콜 제품인지 확인",
+        "body": [
+          "모델명과 제조 연월을 함께 확인",
+          "제품안전정보센터 누리집에서 리콜 여부 조회",
+          "대상이면 사용 중지 후 안전조치 받기"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(250 280) scale(1.4)\"><rect x=\"-80\" y=\"-50\" width=\"160\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-56 -20 H56 M-56 4 H30 M-56 28 H40\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(420 330) scale(1.0)\"><circle r=\"34\" fill=\"#E7F5FF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M24 24 L56 56\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(680 300) scale(0.8)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"290\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"36\" rx=\"10\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-108\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -90 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -90 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-38\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -20 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -20 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"32\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 50 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 50 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      }
+    ],
+    "caption": "인덕션 상판, 물건 올려두는 곳으로 쓰고 있지 않나요?\n\n국가기술표준원·소방청·한국소비자원이 2026년 9월 발표한 자료(정책브리핑 정책기자단 기사 인용)에 따르면 전기레인지 관련 화재는 2023년 350건, 2024년 369건, 2025년 434건으로 늘었고, 2026년에도 8월까지 257건이 발생했습니다. 같은 발표에서 음식물 조리와 가연물 방치 등을 포함한 소비자 부주의 관련 화재가 88%(1,242건)였고, 음식물 조리 중 435건, 사용 부주의 322건, 가연물 근접 312건 순이었습니다.\n\n전기레인지 안전 습관\n1) 조리할 때 자리를 오래 비우지 않기\n2) 종이·천 등 불이 붙기 쉬운 물건은 멀리, 상판을 물건 보관 공간으로 쓰지 않기\n3) 잠금 기능으로 반려동물 등에 의한 오작동 예방\n4) 화력 '0'에서 끝내지 말고 전원이 실제로 꺼졌는지 확인(제품 설명서 확인)\n5) 인덕션은 바닥에 자성이 있는 적합한 용기 사용, 'IH'·인덕션 사용 가능 표시와 제조사 안내 확인\n6) 모델명과 제조 연월로 리콜 대상인지 확인(제품안전정보센터 www.safetykorea.kr), 대상이면 사용 중지 후 안전조치\n\n출처:\n- 대한민국 정책브리핑 – 인덕션도 '짝'이 있다…주방의 안전 위한 조리도구 꼼꼼히 확인(2026.10., 정책기자단, 국가기술표준원·소방청·한국소비자원 발표 자료 인용)\n\n개인이 운영하는 안전정보 공유 계정이며 소속 기관의 공식 입장과 무관합니다. 법령 해석의 최종 근거는 국가법령정보센터 원문입니다.",
+    "hashtags": [
+      "#전기레인지",
+      "#인덕션",
+      "#생활전기안전",
+      "#주방화재",
+      "#화재예방",
+      "#리콜확인"
+    ],
+    "sources": [
+      {
+        "title": "인덕션도 '짝'이 있다…주방의 안전 위한 조리도구 꼼꼼히 확인(2026.10.26., 정책기자단, 국가기술표준원·소방청·한국소비자원 2026.9. 발표 자료 인용)",
+        "url": "https://www.korea.kr/news/reporterView.do?newsId=148974240",
+        "publisher": "대한민국 정책브리핑"
+      }
+    ],
+    "legal_refs": []
+  },
+  "review": {
+    "score": 92,
+    "passed": true,
+    "issues": [
+      {
+        "severity": "major",
+        "where": "2장·캡션",
+        "problem": "1차: 원인 비율(35·26·25%)이 부주의 화재 1,242건 기준인데 전체 화재 비율처럼 제시",
+        "fix": "% 표기 삭제, '소비자 부주의 관련 88%(1,242건)'와 원인별 건수만 제시, 원그래프 88:12로 수정(반영)"
+      },
+      {
+        "severity": "major",
+        "where": "표지·6장 일러스트",
+        "problem": "1차: IH 표시가 'IIX'로 보임",
+        "fix": "'IH'로 다시 그림(반영)"
+      },
+      {
+        "severity": "minor",
+        "where": "1·5·6장, 출처",
+        "problem": "2차 인용 표기·날짜·문장 완결·완전 종료 그림·리콜 조회 주소 등",
+        "fix": "기사 인용 명시, 2026.10.26., 전원 아이콘, www.safetykorea.kr 추가(반영). 집계 기간은 단정하지 않는 표현으로 수정"
+      }
+    ],
+    "summary": "수치·수칙이 정책브리핑 기사(국표원·소방청·소비자원 2026.9. 발표 인용)와 일치. 1차 74점 후 보완, 재검수 92점 합격."
+  }
+}
