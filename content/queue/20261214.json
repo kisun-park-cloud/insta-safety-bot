@@ -1,0 +1,153 @@
+{
+  "date": "20261214",
+  "category": "electrical_knowledge",
+  "research": {
+    "topic": "과전류 차단장치의 정의·설치 방법, 단로기 개폐, 비상전원(안전보건규칙 제305·307·308조)",
+    "key_facts": [
+      "제305조: 과전류(정격전류를 초과하는 전류로서 단락사고전류, 지락사고전류를 포함)로 인한 재해 방지를 위해 과전류차단장치(차단기·퓨즈 또는 보호계전기 등과 이에 수반되는 변성기)를 다음 방법으로 설치 — 1. 반드시 접지선이 아닌 전로에 직렬로 연결하여 과전류 발생 시 전로를 자동으로 차단하도록 설치 2. 차단기·퓨즈는 계통에서 발생하는 최대 과전류에 대하여 충분하게 차단할 수 있는 성능 3. 과전류차단장치가 전기계통상에서 상호 협조·보완되어 과전류를 효과적으로 차단",
+      "제307조: 부하전류를 차단할 수 없는 고압 또는 특별고압의 단로기 또는 선로개폐기를 개로·폐로하는 경우 오조작 방지를 위해 해당 전로가 무부하임을 확인한 후에 조작하도록 주의 표지판 등 설치. 다만, 전로가 무부하로 되지 아니하면 개로·폐로할 수 없도록 하는 연동장치를 설치한 경우는 예외",
+      "제308조: ① 정전에 의한 기계·설비의 갑작스러운 정지로 화재·폭발 등 재해가 발생할 우려가 있는 경우 비상발전기, 비상전원용 수전설비, 축전지 설비, 전기저장장치 등 비상전원을 접속하여 정전 시 비상전력이 공급되도록 ② 비상전원의 용량은 연결된 부하를 각각의 필요에 따라 충분히 가동할 수 있어야 함",
+      "제324조: 제301조부터 제310조까지 등은 대지전압 30볼트 이하인 전기기계·기구·배선 또는 이동전선에는 적용하지 않음",
+      "조문 확인: 국가법령정보센터 산업안전보건기준에 관한 규칙 2025.9.1. 시행본(lsiSeq=273603) 본문"
+    ],
+    "legal_refs": [
+      "산업안전보건기준에 관한 규칙 제305조",
+      "산업안전보건기준에 관한 규칙 제307조",
+      "산업안전보건기준에 관한 규칙 제308조",
+      "산업안전보건기준에 관한 규칙 제324조"
+    ],
+    "sources": [
+      {
+        "title": "산업안전보건기준에 관한 규칙 제305조(과전류 차단장치)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273603",
+        "publisher": "국가법령정보센터(법제처)"
+      },
+      {
+        "title": "산업안전보건기준에 관한 규칙 제307조(단로기 등의 개폐)·제308조(비상전원)·제324조(적용 제외)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273603",
+        "publisher": "국가법령정보센터(법제처)"
+      }
+    ]
+  },
+  "post": {
+    "category": "electrical_knowledge",
+    "title": "차단기, 어디에 달까?",
+    "subtitle": "과전류 차단장치·단로기·비상전원 기준",
+    "cover_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(260 445) scale(1.2)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-116\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(470 230) scale(1.1)\"><path d=\"M0 0 l-30 -20 M0 0 l-10 -36 M0 0 l20 -30 M0 0 l34 -6 M0 0 l26 20\" fill=\"none\" stroke=\"#FFD43B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#FF922B\"/></g><g transform=\"translate(650 330) scale(1.0)\"><rect x=\"-70\" y=\"-24\" width=\"140\" height=\"48\" rx=\"24\" fill=\"#FFFFFF\" opacity=\"0.9\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"-20\" width=\"24\" height=\"40\" rx=\"6\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"-20\" width=\"24\" height=\"40\" rx=\"6\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-66 0 q16 -12 32 0 t32 0 t32 0 t36 0\" fill=\"none\" stroke=\"#868E96\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 130) scale(0.6)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+    "slides": [
+      {
+        "heading": "과전류란?",
+        "body": [
+          "정격전류를 초과하는 전류",
+          "단락사고전류·지락사고전류도 포함",
+          "(제305조)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(260 270) scale(1.4)\"><circle r=\"70\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 10 A55 55 0 0 1 50 10\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"10\"/><path d=\"M0 10 L43.3 -15.0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"10\" r=\"8\" fill=\"#22304A\"/></g><g transform=\"translate(480 250) scale(1.0)\"><path d=\"M0 0 l-30 -20 M0 0 l-10 -36 M0 0 l20 -30 M0 0 l34 -6 M0 0 l26 20\" fill=\"none\" stroke=\"#FFD43B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"10\" fill=\"#FF922B\"/></g><path d=\"M560 300 H860\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(780 160) scale(0.6)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "과전류차단장치란?",
+        "body": [
+          "차단기·퓨즈 또는 보호계전기 등과",
+          "이에 수반되는 변성기(제305조)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(220 445) scale(1.0)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(450 300) scale(0.9)\"><rect x=\"-70\" y=\"-24\" width=\"140\" height=\"48\" rx=\"24\" fill=\"#FFFFFF\" opacity=\"0.9\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"-20\" width=\"24\" height=\"40\" rx=\"6\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"-20\" width=\"24\" height=\"40\" rx=\"6\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-66 0 q16 -12 32 0 t32 0 t32 0 t36 0\" fill=\"none\" stroke=\"#868E96\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"620\" y=\"220\" width=\"160\" height=\"150\" rx=\"16\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M660 260 H740 M660 300 H720 M660 330 H740\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "설치 1: 전로에 직렬로",
+        "body": [
+          "접지선이 아닌 전로에 직렬로 연결",
+          "과전류가 생기면 자동으로 차단(1호)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><path d=\"M80 170 H820\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(400 230) scale(0.5)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(560 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M80 380 H820\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(400 440) scale(0.5)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M120 380 V420 M100 420 H140 M108 432 H132 M116 444 H124\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(560 320) scale(0.5)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "설치 2·3: 성능·협조",
+        "body": [
+          "차단기·퓨즈는 최대 과전류를 충분히 차단(2호)",
+          "여러 차단장치가 상호 협조·보완해",
+          "효과적으로 차단(3호)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><path d=\"M60 300 H700\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(200 445) scale(1.0)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(440 445) scale(0.8)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(640 445) scale(0.6)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 160) scale(0.6)\"><circle r=\"70\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 10 A55 55 0 0 1 50 10\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"10\"/><path d=\"M0 10 L43.3 -15.0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"10\" r=\"8\" fill=\"#22304A\"/></g><g transform=\"translate(820 300) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "단로기는 무부하에서",
+        "body": [
+          "부하전류를 못 끊는 고압·특고압 단로기 등(제307조)",
+          "무부하 확인 후 조작하도록 주의 표지판 등 설치",
+          "(무부하 아니면 개폐 안 되는 연동장치 시 예외)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(260 280) scale(1.4)\"><path d=\"M-120 0 H-40 M40 0 H120\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" r=\"10\" fill=\"#22304A\"/><circle cx=\"40\" r=\"10\" fill=\"#22304A\"/><path d=\"M-40 0 L30 -50\" fill=\"none\" stroke=\"#868E96\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(600 300) scale(1.2)\"><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"100\" rx=\"10\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(0 -10) scale(0.6)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g><path d=\"M0 40 V100\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "정전 대비 비상전원",
+        "body": [
+          "갑자기 멈추면 화재·폭발 우려 있는 기계엔",
+          "비상발전기·축전지·전기저장장치 등 접속",
+          "용량은 각 부하를 필요만큼 충분히 가동(제308조)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(220 445) scale(1.0)\"><rect x=\"-100\" y=\"-160\" width=\"200\" height=\"160\" rx=\"14\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-40\" cy=\"-90\" r=\"34\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -90 l20 -14\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"-130\" width=\"60\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M330 360 H420\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(560 445) scale(1.0)\"><rect x=\"-110\" y=\"-120\" width=\"220\" height=\"120\" rx=\"16\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-100\" width=\"80\" height=\"60\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(50 -70) scale(0.6)\"><path d=\"M10 -50 L-26 8 H0 L-12 52 L30 -10 H4 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"-70\" cy=\"0\" r=\"14\" fill=\"#22304A\"/><circle cx=\"70\" cy=\"0\" r=\"14\" fill=\"#22304A\"/></g><path d=\"M220 300 Q500 200 780 345\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(780 445) scale(0.9)\"><rect x=\"-50\" y=\"-100\" width=\"100\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-116\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#22304A\"/><rect x=\"-36\" y=\"-80\" width=\"72\" height=\"66\" rx=\"8\" fill=\"#51CF66\"/></g><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "관련 법령",
+        "body": [
+          "산업안전보건기준에 관한 규칙",
+          "제305조·제307조·제308조",
+          "※ 대지전압 30V 이하 설비는 적용 제외(제324조)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 290) scale(1.0)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"290\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"36\" rx=\"10\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-108\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -90 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -90 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-38\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -20 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -20 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"32\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 50 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 50 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(640 445) scale(0.9)\"><rect x=\"-70\" y=\"-200\" width=\"140\" height=\"200\" rx=\"20\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-180\" width=\"80\" height=\"100\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"-170\" width=\"28\" height=\"80\" rx=\"8\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-12\" y=\"-166\" width=\"24\" height=\"22\" rx=\"5\" fill=\"#22304A\"/><circle cx=\"-13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-44\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-45.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-34.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -34.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(470 110) scale(0.8)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 150) scale(1.0)\"><path d=\"M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>"
+      }
+    ],
+    "caption": "차단기와 퓨즈, 법령에선 어떻게 설치하라고 할까요?\n\n산업안전보건기준에 관한 규칙 제305조는 과전류를 '정격전류를 초과하는 전류(단락사고전류·지락사고전류 포함)'로, 과전류차단장치를 '차단기·퓨즈 또는 보호계전기 등과 이에 수반되는 변성기'로 정하고 다음과 같이 설치하도록 합니다.\n1) 반드시 접지선이 아닌 전로에 직렬로 연결해 과전류가 생기면 전로를 자동으로 차단\n2) 차단기·퓨즈는 계통의 최대 과전류를 충분히 차단할 수 있는 성능\n3) 과전류차단장치가 전기계통상에서 상호 협조·보완되어 효과적으로 차단\n\n함께 알아 둘 기준\n4) 부하전류를 차단할 수 없는 고압·특별고압 단로기·선로개폐기는 무부하임을 확인한 후 조작하도록 주의 표지판 등 설치(무부하가 아니면 개폐되지 않는 연동장치를 설치한 경우 예외)(제307조)\n5) 정전으로 기계·설비가 갑자기 멈춰 화재·폭발 등이 우려되면 비상발전기·비상전원용 수전설비·축전지 설비·전기저장장치 등 비상전원을 접속하고, 용량은 연결된 부하를 충분히 가동할 수 있게(제308조)\n\n※ 대지전압 30V 이하인 전기기계·기구 등에는 위 규정이 적용되지 않습니다(제324조). 세부 요건은 법령 원문(2025.9.1. 시행본 기준)을 확인하세요.\n\n출처:\n- 국가법령정보센터(법제처) – 산업안전보건기준에 관한 규칙 제305조·제307조·제308조·제324조\n\n개인이 운영하는 안전정보 공유 계정이며 소속 기관의 공식 입장과 무관합니다. 법령 해석의 최종 근거는 국가법령정보센터 원문입니다.",
+    "hashtags": [
+      "#과전류",
+      "#차단기",
+      "#전기상식",
+      "#전기안전",
+      "#비상전원",
+      "#안전보건규칙"
+    ],
+    "sources": [
+      {
+        "title": "산업안전보건기준에 관한 규칙 제305조(과전류 차단장치)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273603",
+        "publisher": "국가법령정보센터(법제처)"
+      },
+      {
+        "title": "산업안전보건기준에 관한 규칙 제307조(단로기 등의 개폐)·제308조(비상전원)·제324조(적용 제외)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273603",
+        "publisher": "국가법령정보센터(법제처)"
+      }
+    ],
+    "legal_refs": [
+      "산업안전보건기준에 관한 규칙 제305조",
+      "산업안전보건기준에 관한 규칙 제307조",
+      "산업안전보건기준에 관한 규칙 제308조",
+      "산업안전보건기준에 관한 규칙 제324조"
+    ]
+  },
+  "review": {
+    "score": 92,
+    "passed": true,
+    "issues": [
+      {
+        "severity": "major",
+        "where": "5장 3행",
+        "problem": "제307조 예외 '개로·폐로할 수 없도록 하는 연동장치'를 '안 열리는'으로 축약해 폐로 쪽이 빠짐",
+        "fix": "'무부하 아니면 개폐 안 되는 연동장치'로 수정(반영)"
+      },
+      {
+        "severity": "minor",
+        "where": "4·5·6장",
+        "problem": "주어·서술어·조문 표기 누락, '각각의 필요에 따라' 생략",
+        "fix": "'차단기·퓨즈는', '표지판 등 설치', '(제307조)', '각 부하를 필요만큼'으로 보완(반영)"
+      },
+      {
+        "severity": "minor",
+        "where": "일러스트 4·6장",
+        "problem": "차단기 계통 연결선 끊김, 축전지 미접속",
+        "fix": "연결선 추가(반영)"
+      }
+    ],
+    "summary": "제305·307·308·324조 정의·요건·예외가 원문과 일치. 92점 합격, 예외 요약과 일러스트 연결 보완 반영."
+  }
+}
