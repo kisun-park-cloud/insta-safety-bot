@@ -334,5 +334,13 @@
     "status": "published",
     "media_id": "17916974520480837",
     "format": "carousel"
+  },
+  {
+    "date": "20261215",
+    "category": "electrical_safety",
+    "topic": "전기작업, 아무나 할까?",
+    "status": "published",
+    "media_id": "18125796568979117",
+    "format": "carousel"
   }
 ]
