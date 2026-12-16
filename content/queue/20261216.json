@@ -1,0 +1,123 @@
+{
+  "date": "20261216",
+  "category": "home_electrical",
+  "research": {
+    "topic": "대규모 정전(블랙아웃) 대비·대처 요령",
+    "key_facts": [
+      "정책브리핑 정책뉴스(KTV 한국정책방송, 2013.8.14.): 블랙아웃이 예고되면 음식 보관용 비상 아이스박스나 아이스팩 준비, 자가 발전이 가능한 라디오와 구급상자, 다목적 칼, 치약·칫솔 등 위생도구를 챙기고, 휴대전화 배터리를 충전하고, 비상연락망과 여분의 돈도 확인",
+      "정전이 발생하면 음식 상태 보존이 중요: 냉장고 냉기 유지를 위해 문을 여는 횟수를 줄이고 부패하기 쉬운 음식부터 꺼내 먹기",
+      "어둡더라도 양초는 화재 위험이 있기 때문에 사용하지 말아야 함. 필수 가전이 아닌 전자제품은 전원을 뽑아둬야 함 — 전력이 돌아오는 과정에서 과전류가 흘러 기기가 고장날 수 있기 때문",
+      "아파트 현관문 번호키가 방전되거나 엘리베이터 작동이 멈춰 사고가 날 수 있기 때문에 일단 집에 머무는 것이 가장 안전. 블랙아웃이 발생했다면 신호등이 꺼져 교통대란이 발생할 수 있는 만큼 자동차 이용은 삼가야 함",
+      "'손전등 준비'는 출처에 없는 일반 안내로 ※ 표시"
+    ],
+    "legal_refs": [],
+    "sources": [
+      {
+        "title": "'블랙아웃' 발생시 대처법은?(2013.8.14., KTV 한국정책방송)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148765883",
+        "publisher": "대한민국 정책브리핑"
+      }
+    ]
+  },
+  "post": {
+    "category": "home_electrical",
+    "title": "정전되면 뭐부터 할까?",
+    "subtitle": "대규모 정전(블랙아웃) 대비·대처 요령",
+    "cover_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#22304A\" opacity=\"0.18\"/><g transform=\"translate(260 445) scale(1.0)\"><path d=\"M-130 -150 L0 -260 L130 -150 Z\" fill=\"#FF922B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"150\" rx=\"10\" fill=\"#FFF3BF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-120\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-120\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-25\" y=\"-70\" width=\"50\" height=\"70\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(520 150) scale(0.9)\"><circle r=\"40\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 40 H16 M-12 54 H12\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(560 330) scale(0.9)\"><rect x=\"-70\" y=\"-20\" width=\"110\" height=\"40\" rx=\"12\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -30 H70 V30 H40 Z\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 -24 L180 -70 V70 L72 24 Z\" fill=\"#FFF3B0\" opacity=\"0.8\"/></g><g transform=\"translate(820 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+    "slides": [
+      {
+        "heading": "정전 예고되면 준비",
+        "body": [
+          "아이스박스·아이스팩, 자가발전 라디오·구급상자",
+          "휴대전화 충전, 비상연락망·여분의 돈 확인",
+          "(KTV·정책브리핑, 2013.8. 보도)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(160 400) scale(0.9)\"><rect x=\"-80\" y=\"-70\" width=\"160\" height=\"110\" rx=\"14\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-90\" y=\"-90\" width=\"180\" height=\"30\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(380 380) scale(0.9)\"><rect x=\"-80\" y=\"-50\" width=\"160\" height=\"100\" rx=\"16\" fill=\"#FF922B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-36\" cy=\"0\" r=\"28\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"-20\" width=\"50\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -50 L70 -100\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(580 390) scale(0.9)\"><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"92\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-10\" y=\"-30\" width=\"20\" height=\"60\" rx=\"4\" fill=\"#FF6B6B\"/><rect x=\"-30\" y=\"-10\" width=\"60\" height=\"20\" rx=\"4\" fill=\"#FF6B6B\"/><path d=\"M-24 -46 V-62 H24 V-46\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(780 380) scale(0.9)\"><rect x=\"-40\" y=\"-70\" width=\"80\" height=\"140\" rx=\"14\" fill=\"#22304A\"/><rect x=\"-30\" y=\"-56\" width=\"60\" height=\"100\" rx=\"6\" fill=\"#FFFFFF\"/><rect x=\"-18\" y=\"-20\" width=\"36\" height=\"20\" rx=\"4\" fill=\"#51CF66\"/><rect x=\"18\" y=\"-14\" width=\"5\" height=\"8\" fill=\"#51CF66\"/></g><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "냉장고 문은 덜 열기",
+        "body": [
+          "냉기 유지를 위해 여는 횟수 줄이기",
+          "상하기 쉬운 음식부터 먹기"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#22304A\" opacity=\"0.18\"/><g transform=\"translate(300 445) scale(1.0)\"><rect x=\"-80\" y=\"-280\" width=\"160\" height=\"280\" rx=\"16\" fill=\"#F1F3F5\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-80 -170 H80\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M50 -240 V-200 M50 -140 V-90\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-13.2\" cy=\"-60\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"13.2\" cy=\"-60\" r=\"5.3999999999999995\" fill=\"#22304A\"/><circle cx=\"-11.399999999999999\" cy=\"-61.8\" r=\"2.1\" fill=\"#FFFFFF\"/><circle cx=\"15.0\" cy=\"-61.8\" r=\"2.1\" fill=\"#FFFFFF\"/><ellipse cx=\"-20.4\" cy=\"-50.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><ellipse cx=\"20.4\" cy=\"-50.4\" rx=\"6.0\" ry=\"3.5999999999999996\" fill=\"#FFA8B8\"/><path d=\"M-7.199999999999999 -50.4 q7.199999999999999 8.4 14.399999999999999 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"640\" cy=\"260\" r=\"70\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M640 260 V214 M640 260 L672 276\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(800 120) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "양초는 쓰지 않기",
+        "body": [
+          "어두워도 양초는 화재 위험",
+          "※ 일반 안내: 손전등을 미리 준비해 두세요"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#22304A\" opacity=\"0.18\"/><g transform=\"translate(250 400) scale(1.2)\"><rect x=\"-20\" y=\"-100\" width=\"40\" height=\"100\" rx=\"6\" fill=\"#FFF3BF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -110 q-16 -20 0 -44 q16 24 0 44z\" fill=\"#FF922B\" stroke=\"#22304A\" stroke-width=\"3\"/></g><g transform=\"translate(250 160) scale(0.6)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(500 330) scale(1.1)\"><rect x=\"-70\" y=\"-20\" width=\"110\" height=\"40\" rx=\"12\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -30 H70 V30 H40 Z\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 -24 L180 -70 V70 L72 24 Z\" fill=\"#FFF3B0\" opacity=\"0.8\"/></g><g transform=\"translate(780 150) scale(0.6)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "플러그는 뽑아 두기",
+        "body": [
+          "필수 가전이 아닌 전자제품은 전원 뽑기",
+          "전기가 돌아올 때 과전류로",
+          "기기가 고장날 수 있어요"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#22304A\" opacity=\"0.18\"/><g transform=\"translate(240 300) scale(1.0)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"160\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-20\" cy=\"0\" r=\"9\" fill=\"#22304A\"/><circle cx=\"20\" cy=\"0\" r=\"9\" fill=\"#22304A\"/></g><g transform=\"translate(450 320) scale(0.9)\"><rect x=\"-40\" y=\"-36\" width=\"80\" height=\"72\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -36 V-70 M14 -36 V-70\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 36 Q0 90 -70 100\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(450 150) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(680 380) scale(1.0)\"><rect x=\"-90\" y=\"-130\" width=\"180\" height=\"110\" rx=\"10\" fill=\"#22304A\"/><rect x=\"-80\" y=\"-120\" width=\"160\" height=\"90\" rx=\"6\" fill=\"#495057\"/><path d=\"M-30 -20 L-40 0 M30 -20 L40 0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 180) scale(0.5)\"><path d=\"M10 -50 L-26 8 H0 L-12 52 L30 -10 H4 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 330) scale(0.4)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "일단 집에 머물기",
+        "body": [
+          "현관 번호키 방전, 엘리베이터 멈춤으로",
+          "사고가 날 수 있어요",
+          "대규모 정전 땐 일단 집에 머무는 것이 안전"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#22304A\" opacity=\"0.18\"/><g transform=\"translate(200 445) scale(0.8)\"><rect x=\"-90\" y=\"-260\" width=\"180\" height=\"260\" rx=\"10\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -260 V0\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"-170\" width=\"40\" height=\"70\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(400 300) scale(0.9)\"><rect x=\"-40\" y=\"-80\" width=\"80\" height=\"160\" rx=\"14\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-26\" y=\"-60\" width=\"52\" height=\"70\" rx=\"6\" fill=\"#ADB5BD\"/><circle cx=\"-12\" cy=\"-46\" r=\"5\" fill=\"#22304A\"/><circle cx=\"-12\" cy=\"-26\" r=\"5\" fill=\"#22304A\"/><circle cx=\"0\" cy=\"-46\" r=\"5\" fill=\"#22304A\"/><circle cx=\"0\" cy=\"-26\" r=\"5\" fill=\"#22304A\"/><circle cx=\"12\" cy=\"-46\" r=\"5\" fill=\"#22304A\"/><circle cx=\"12\" cy=\"-26\" r=\"5\" fill=\"#22304A\"/></g><g transform=\"translate(300 120) scale(0.6)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g><g transform=\"translate(700 445) scale(0.8)\"><path d=\"M-130 -150 L0 -260 L130 -150 Z\" fill=\"#FF922B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"150\" rx=\"10\" fill=\"#FFF3BF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-120\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"30\" y=\"-120\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-25\" y=\"-70\" width=\"50\" height=\"70\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(700 120) scale(0.6)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "자동차 이용은 삼가기",
+        "body": [
+          "대규모 정전 땐 신호등이 꺼져",
+          "교통대란이 생길 수 있어요",
+          "자동차 이용은 삼가기"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#22304A\" opacity=\"0.18\"/><g transform=\"translate(260 445) scale(1.0)\"><rect x=\"-14\" y=\"-40\" width=\"28\" height=\"240\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-160\" width=\"100\" height=\"130\" rx=\"16\" fill=\"#22304A\"/><circle cy=\"-135\" r=\"16\" fill=\"#495057\"/><circle cy=\"-95\" r=\"16\" fill=\"#495057\"/><circle cy=\"-55\" r=\"16\" fill=\"#495057\"/></g><g transform=\"translate(560 430) scale(1.0)\"><path d=\"M-110 0 V-50 Q-110 -70 -80 -74 L-50 -110 H50 L80 -74 Q110 -70 110 -50 V0 Z\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-60\" cy=\"0\" r=\"22\" fill=\"#22304A\"/><circle cx=\"60\" cy=\"0\" r=\"22\" fill=\"#22304A\"/></g><g transform=\"translate(560 230) scale(0.6)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 160) scale(0.6)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "오늘의 체크",
+        "body": [
+          "□ 라디오·구급상자·휴대폰 충전",
+          "□ 양초 대신 손전등(※ 일반 안내)",
+          "□ 필수 가전 외 플러그 뽑기"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 290) scale(1.0)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"290\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"36\" rx=\"10\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-108\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -90 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -90 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-38\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -20 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -20 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"32\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 50 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 50 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(560 330) scale(0.8)\"><rect x=\"-70\" y=\"-20\" width=\"110\" height=\"40\" rx=\"12\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -30 H70 V30 H40 Z\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M72 -24 L180 -70 V70 L72 24 Z\" fill=\"#FFF3B0\" opacity=\"0.8\"/></g><g transform=\"translate(760 400) scale(0.6)\"><rect x=\"-80\" y=\"-50\" width=\"160\" height=\"100\" rx=\"16\" fill=\"#FF922B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-36\" cy=\"0\" r=\"28\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"-20\" width=\"50\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -50 L70 -100\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(470 110) scale(0.8)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      }
+    ],
+    "caption": "갑자기 전기가 끊기면, 무엇부터 해야 할까요?\n\n정책브리핑에 실린 KTV 한국정책방송 보도(2013.8.)가 소개한 대규모 정전(블랙아웃) 대처 요령입니다.\n\n정전이 예고되면\n1) 음식 보관용 아이스박스·아이스팩, 자가발전 라디오·구급상자·위생도구 준비\n2) 휴대전화 배터리 충전, 비상연락망과 여분의 돈 확인\n\n정전이 되면\n3) 냉장고 문 여는 횟수를 줄이고 상하기 쉬운 음식부터 먹기\n4) 어둡더라도 양초는 화재 위험이 있어 사용하지 않기\n5) 필수 가전이 아닌 전자제품은 전원을 뽑아 두기(전기가 돌아올 때 과전류로 고장날 수 있음)\n6) 현관 번호키 방전·엘리베이터 멈춤 사고 우려가 있어 일단 집에 머물기\n7) 신호등이 꺼져 교통대란이 생길 수 있어 자동차 이용 삼가기\n\n※ 일반 안내: 양초 대신 쓸 손전등을 미리 준비해 두세요.\n※ 2013년 보도 기준 내용입니다.\n\n출처:\n- 대한민국 정책브리핑 – '블랙아웃' 발생시 대처법은?(2013.8., KTV 한국정책방송)\n\n개인이 운영하는 안전정보 공유 계정이며 소속 기관의 공식 입장과 무관합니다. 법령 해석의 최종 근거는 국가법령정보센터 원문입니다.",
+    "hashtags": [
+      "#정전",
+      "#블랙아웃",
+      "#생활전기안전",
+      "#정전대처",
+      "#화재예방",
+      "#전기안전"
+    ],
+    "sources": [
+      {
+        "title": "'블랙아웃' 발생시 대처법은?(2013.8.14., KTV 한국정책방송)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148765883",
+        "publisher": "대한민국 정책브리핑"
+      }
+    ],
+    "legal_refs": []
+  },
+  "review": {
+    "score": 88,
+    "passed": true,
+    "reviewer": "independent-subagent",
+    "issues": [
+      "출처 게재일 2013.8.15.→2013.8.14. 수정(반영)",
+      "4장 플러그 분리 표현 명확화·과전류 경고 아이콘 교체(반영)",
+      "2장 냉장고-시계 연결선 제거(반영)",
+      "5장 '대규모 정전 땐 일단 집에 머무는 것이 안전'으로 범위 한정(반영)",
+      "1장 출처 시점 '2013.8. 보도'로 구체화(반영)",
+      "원문 저작권(KTV) 고려해 사실 요약·출처 명시 유지",
+      "면책문은 config 고정 문구로 유지"
+    ],
+    "summary": "사실·기술 오류 없음, 출처 날짜 및 일러스트 모호성 수정 후 합격"
+  }
+}
