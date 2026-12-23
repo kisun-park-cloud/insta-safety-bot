@@ -1,0 +1,135 @@
+{
+  "date": "20261223",
+  "category": "home_electrical",
+  "research": {
+    "topic": "전자레인지 안전 사용 — 알루미늄 호일·금속 용기 불꽃·화재, 사용 가능 재질, 껍질 식품·밀봉 용기",
+    "key_facts": [
+      "식약처(2020.5.19.): 일반적으로 종이, 유리, 도자기, 폴리프로필렌(PP) 등은 사용 가능하나 '전자레인지용' 표시를 반드시 확인. 사용 가능: 종이·유리·도자기·PP·고밀도폴리에틸렌(HDPE) 등. 부적합: 멜라민수지·페놀수지·요소수지·PET·알루미늄 호일 등",
+      "식약처(2020): 알루미늄 호일 등은 전자레인지에서 불꽃을 일으켜 화재 위험이 있으니 사용해서는 안 됨. 폴리스티렌(PS)은 변형이 일어나므로 가열 금지. 기름기나 수분이 많은 식품은 고온으로 과열될 수 있어 화상 등 주의",
+      "식약청 Q&A 소개(2012.11.15.): 알루미늄호일(은박지)과 금속 용기는 식품이 가열되지 않을뿐더러 끝이 날카로운 금속은 마이크로파가 집중되어 불꽃이 일어나므로 사용하지 않도록 함. PS(컵라면·요구르트 용기 등)는 내열성이 낮아 고온에서 녹을 수 있음",
+      "같은 자료: 밤·계란·소시지 등 껍질이 있는 음식은 껍질을 제거하거나 칼집을 내어 조리. 밀봉된 용기나 포장은 뚜껑을 조금 열고 가열. 전자레인지로 물을 끓여 커피믹스를 넣는 경우 끓어 넘칠 수 있어 최소 30초 이상 기다리는 것이 좋음",
+      "저작권: 자료1 텍스트 공공누리 제4유형(출처표시·상업적 이용금지·변경금지) → 원문 문장 그대로 옮기지 않고 사실만 요약. 자료2는 제3자 저작물(공공누리 없음) → 사실만 요약·출처 표기",
+      "원문 확인 경로: 이 세션의 직접 접속이 끊겨 web-fetch 에이전트로 2026.12.23. 확인(발췌: scratchpad/dl1223/sources_excerpt.txt)"
+    ],
+    "legal_refs": [],
+    "sources": [
+      {
+        "title": "전자레인지 전용 식품용기, 바로 알고 사용해요!(2020.5.19.)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148872536",
+        "publisher": "대한민국 정책브리핑(식품의약품안전처)"
+      },
+      {
+        "title": "플라스틱, 전자레인지에 넣지 마세요(2012.11.15.)",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148752702",
+        "publisher": "대한민국 정책브리핑(식품의약품안전청 Q&A 소개)"
+      }
+    ]
+  },
+  "post": {
+    "category": "home_electrical",
+    "title": "전자레인지에 호일?",
+    "subtitle": "불꽃·화재 막는 전자레인지 사용법",
+    "cover_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(360 400) scale(1.1)\"><rect x=\"-170\" y=\"-200\" width=\"340\" height=\"200\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-180\" width=\"220\" height=\"160\" rx=\"14\" fill=\"#C5F6FA\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -40) scale(0.9)\"><path d=\"M-50 -40 H50 Q50 0 0 0 Q-50 0 -50 -40 Z\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"90\" y=\"-180\" width=\"60\" height=\"160\" rx=\"10\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-140\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-100\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"-70\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(700 150) scale(0.7)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(720 420) scale(1.0)\"><path d=\"M-50 0 L-40 -40 L-10 -30 L10 -50 L40 -35 L50 0 Z\" fill=\"#DEE2E6\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -15 L-10 -25 M10 -20 L30 -30\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(780 330) scale(0.5)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(150 110) scale(0.8)\"><path d=\"M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>",
+    "slides": [
+      {
+        "heading": "호일·금속 용기는 X",
+        "body": [
+          "호일·금속 그릇은 음식이 잘 데워지지 않아요",
+          "뾰족한 금속 끝에 전자파가 몰리면 불꽃이 튀어요",
+          "(식약청 Q&A, 2012.)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(380 420) scale(1.1)\"><rect x=\"-170\" y=\"-200\" width=\"340\" height=\"200\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-180\" width=\"220\" height=\"160\" rx=\"14\" fill=\"#C5F6FA\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -30) scale(1.1)\"><path d=\"M-50 0 L-40 -40 L-10 -30 L10 -50 L40 -35 L50 0 Z\" fill=\"#DEE2E6\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -15 L-10 -25 M10 -20 L30 -30\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(-40 -110) scale(0.9)\"><path d=\"M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -40 l12 12 M40 -40 l-12 12 M40 40 l-12 -12\" fill=\"none\" stroke=\"#FF922B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"90\" y=\"-180\" width=\"60\" height=\"160\" rx=\"10\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-140\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-100\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"-70\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(720 150) scale(0.7)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "불꽃이 불로 번질 수도",
+        "body": [
+          "호일에서 튄 불꽃이 화재로 이어질 수 있어",
+          "식약처도 호일은 쓰지 말라고 안내해요",
+          "→ 호일은 빼고 돌리기(식약처, 2020.)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(380 420) scale(1.1)\"><rect x=\"-170\" y=\"-200\" width=\"340\" height=\"200\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-180\" width=\"220\" height=\"160\" rx=\"14\" fill=\"#C5F6FA\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -30) scale(1.1)\"><path d=\"M-50 0 L-40 -40 L-10 -30 L10 -50 L40 -35 L50 0 Z\" fill=\"#DEE2E6\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -15 L-10 -25 M10 -20 L30 -30\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(-80 -110) scale(0.7)\"><path d=\"M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -40 l12 12 M40 -40 l-12 12 M40 40 l-12 -12\" fill=\"none\" stroke=\"#FF922B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(0 -130) scale(0.6)\"><path d=\"M0 -30 L8 -8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8 -8 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-40 -40 l12 12 M40 -40 l-12 12 M40 40 l-12 -12\" fill=\"none\" stroke=\"#FF922B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"90\" y=\"-180\" width=\"60\" height=\"160\" rx=\"10\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-140\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-100\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"-70\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(720 160) scale(0.8)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "써도 되는 재질",
+        "body": [
+          "종이·유리·도자기·PP·HDPE 등",
+          "단, 제품의 '전자레인지용' 표시 꼭 확인",
+          "(식약처, 2020.)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(180 400) scale(1.3)\"><path d=\"M-50 -40 H50 Q50 0 0 0 Q-50 0 -50 -40 Z\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(380 400) scale(1.3)\"><path d=\"M-30 -70 H30 L24 0 H-24 Z\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(580 400) scale(1.3)\"><path d=\"M-50 -40 H50 Q50 0 0 0 Q-50 0 -50 -40 Z\" fill=\"#C5F6FA\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(760 150) scale(0.7)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "피해야 할 재질",
+        "body": [
+          "멜라민·페놀·요소수지, PET, 알루미늄 호일 등",
+          "PS(컵라면 용기 등)는 변형돼 가열 금지",
+          "(식약처, 2020.)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(220 400) scale(1.4)\"><path d=\"M-30 -70 H30 L24 0 H-24 Z\" fill=\"#FFF3BF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(450 400) scale(1.6)\"><path d=\"M-50 0 L-40 -40 L-10 -30 L10 -50 L40 -35 L50 0 Z\" fill=\"#DEE2E6\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 -15 L-10 -25 M10 -20 L30 -30\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(660 400) scale(1.3)\"><path d=\"M-50 -40 H50 Q50 0 0 0 Q-50 0 -50 -40 Z\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(450 170) scale(0.7)\"><circle r=\"38\" fill=\"#FF6B6B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-14 -14 L14 14 M14 -14 L-14 14\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "껍질 있는 음식",
+        "body": [
+          "밤·계란·소시지는 통째로 넣지 말고",
+          "껍질을 까거나 칼집을 낸 뒤 데우기",
+          "※ 일반 안내: 깐 계란도 칼집·구멍 내기 권장"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 420) scale(1.6)\"><ellipse cx=\"0\" cy=\"-40\" rx=\"32\" ry=\"42\" fill=\"#FFF9DB\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M288 360 L312 390\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M318 350 L342 380\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(620 430) scale(0.7)\"><rect x=\"-170\" y=\"-200\" width=\"340\" height=\"200\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-180\" width=\"220\" height=\"160\" rx=\"14\" fill=\"#C5F6FA\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -30) scale(0.7)\"><ellipse cx=\"0\" cy=\"-40\" rx=\"32\" ry=\"42\" fill=\"#FFF9DB\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M-50 -82 L-34 -61 M-34 -86 L-18 -65\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"-180\" width=\"60\" height=\"160\" rx=\"10\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-140\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-100\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"-70\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "밀봉 포장은 틈 내고",
+        "body": [
+          "꽉 닫힌 용기·포장은 틈을 낸 뒤 데우기",
+          "기름·수분 많은 음식은 과열될 수 있어 화상 주의",
+          "(식약청 Q&A 2012·식약처 2020.)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 420) scale(1.6)\"><rect x=\"-60\" y=\"-50\" width=\"120\" height=\"50\" rx=\"10\" fill=\"#C3FAE8\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-66\" y=\"-78\" width=\"120\" height=\"18\" rx=\"8\" fill=\"#63E6BE\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(-12 -66 -60)\"/></g><path d=\"M380 260 q20 -20 0 -40 M420 250 q20 -20 0 -40\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(650 430) scale(0.7)\"><rect x=\"-170\" y=\"-200\" width=\"340\" height=\"200\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-180\" width=\"220\" height=\"160\" rx=\"14\" fill=\"#C5F6FA\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -30) scale(0.6)\"><rect x=\"-60\" y=\"-50\" width=\"120\" height=\"50\" rx=\"10\" fill=\"#C3FAE8\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-66\" y=\"-78\" width=\"120\" height=\"18\" rx=\"8\" fill=\"#63E6BE\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" transform=\"rotate(-12 -66 -60)\"/></g><rect x=\"90\" y=\"-180\" width=\"60\" height=\"160\" rx=\"10\" fill=\"#E9ECEF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-140\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"-100\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"104\" y=\"-70\" width=\"32\" height=\"20\" rx=\"5\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "데운 물은 잠깐 쉬고",
+        "body": [
+          "전자레인지로 데운 물에 커피믹스를 넣을 땐",
+          "끓어 넘칠 수 있어 30초 이상 기다리기",
+          "(식약청 Q&A, 2012.)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 420) scale(1.5)\"><rect x=\"-40\" y=\"-80\" width=\"80\" height=\"80\" rx=\"12\" fill=\"#FF922B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -60 q30 0 30 25 q0 25 -30 25\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"8\"/></g><path d=\"M270 260 q-15 -20 0 -40 M310 255 q-15 -20 0 -40\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(600 300) scale(1.3)\"><circle r=\"50\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0 V-32 M0 0 L22 12\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(780 140) scale(0.6)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      }
+    ],
+    "caption": "전자레인지에 호일째 넣고 돌린 적 있나요?\n\n호일이나 금속 그릇은 음식이 잘 데워지지 않고, 뾰족한 금속 끝에 전자파가 몰리면 불꽃이 튈 수 있습니다(식약청 Q&A, 2012). 이 불꽃이 화재로 이어질 수 있어 식품의약품안전처도 호일은 쓰지 말라고 안내합니다(2020).\n\n이렇게 쓰세요(두 자료를 요약해 다시 씀)\n1) 종이·유리·도자기·폴리프로필렌(PP)·고밀도폴리에틸렌(HDPE) 등은 쓸 수 있지만 '전자레인지용' 표시부터 확인\n2) 멜라민·페놀·요소수지, PET, 알루미늄 호일은 피하고, 컵라면 용기 같은 폴리스티렌(PS)은 열에 모양이 변해 전자레인지에 넣지 않기\n3) 밤·계란·소시지는 통째로 넣지 말고 껍질을 까거나 칼집을 낸 뒤 데우기(※ 일반 안내: 깐 계란도 칼집·구멍을 내는 편이 안전)\n4) 꽉 닫힌 용기·포장은 틈을 낸 뒤 데우고, 기름·수분 많은 음식은 과열될 수 있어 화상 주의\n5) 데운 물에 커피믹스를 넣을 땐 끓어 넘칠 수 있으니 30초 이상 기다리기\n\n※ 2012·2020년 자료 기준이며, 제품별 사용설명서를 우선 확인하세요.\n\n출처:\n- 정책브리핑(www.korea.kr) – 전자레인지 전용 식품용기, 바로 알고 사용해요!(식품의약품안전처, 2020.5.19.)\n- 정책브리핑(www.korea.kr) 건강 – 플라스틱, 전자레인지에 넣지 마세요(하이닥 기사, 식약청 Q&A 소개, 2012.11.15.)\n※ 원문을 그대로 옮기지 않고 사실만 요약했으며, 그림은 자체 제작\n\n개인이 운영하는 안전정보 공유 계정이며 소속 기관의 공식 입장과 무관합니다. 법령 해석의 최종 근거는 국가법령정보센터 원문입니다.",
+    "hashtags": [
+      "#전자레인지",
+      "#알루미늄호일",
+      "#주방안전",
+      "#화재예방",
+      "#생활안전",
+      "#전기안전"
+    ],
+    "sources": [
+      {
+        "title": "전자레인지 전용 식품용기, 바로 알고 사용해요!(2020.5.19.)",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148872536",
+        "publisher": "대한민국 정책브리핑(식품의약품안전처)"
+      },
+      {
+        "title": "플라스틱, 전자레인지에 넣지 마세요(2012.11.15.)",
+        "url": "https://www.korea.kr/news/healthView.do?newsId=148752702",
+        "publisher": "대한민국 정책브리핑(식품의약품안전청 Q&A 소개)"
+      }
+    ],
+    "legal_refs": []
+  },
+  "review": {
+    "score": 91,
+    "passed": true,
+    "reviewer": "independent-subagent",
+    "issues": [
+      "1차 72점 불합격: 공공누리 제4유형(변경금지) 원문 문장 근접 인용 → 2장·캡션 새로 작성(반영)",
+      "PS 금지가 '주의'로 약화 → '가열 금지'로 원문 수준 맞춤(반영)",
+      "5장 칼집 없는 계란에 초록 체크 → 칼집 표시 추가(반영)",
+      "출처에 하이닥·www.korea.kr 표기, 각 장 자료 연도 표기(반영)",
+      "6장 연도 표기 통일, 깐 계란 칼집 일반 안내 추가, 캡션 PS 문장 재작성(반영)",
+      "법령 고지문은 config 고정 원문 유지"
+    ],
+    "summary": "재질 분류·핵심 사실 원문 일치, 저작권 조건 준수하도록 재작성 후 재검수 91점 합격"
+  }
+}
