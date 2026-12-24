@@ -1,0 +1,138 @@
+{
+  "date": "20261224",
+  "category": "accident_case",
+  "research": {
+    "topic": "누전된 컨베이어 본체 접촉 감전 사고사례와 접지·누전차단기",
+    "key_facts": [
+      "고용노동부 재해사례(등록 2003.10.9.): 8.21(목) 14:07경 신발제조 작업장 내에서 제화공인 피재자가 여성용 구두 갑피와 밑창에 접착제를 칠하여 건조용 콘베이어에 올려 놓는 작업을 하던 중 신발 1개가 콘베이어 안쪽으로 떨어진 것을 발견하고 이를 줍다가 누전되는 콘베이어 본체에 접촉 감전되어 병원으로 후송하였으나 같은 날 15:15경 사망(사업장명·소재 동 등은 사용하지 않음)",
+      "제302조①1호: 사업주는 누전에 의한 감전의 위험을 방지하기 위하여 전기 기계·기구의 금속제 외함, 금속제 외피 및 철대에 접지를 해야 함(이 밖에 2~4호 대상 있음)",
+      "제304조①: 1. 대지전압 150V 초과 이동형·휴대형 2. 물 등 도전성 높은 액체가 있는 습윤장소의 저압용 3. 철판·철골 위 등 도전성 높은 장소의 이동형·휴대형 4. 임시배선 전로 설치 장소의 이동형·휴대형 전기기계·기구에 감전방지용 누전차단기 설치. ② 설치 어려운 경우 작업시작 전 접지선 연결 및 접속부 상태 점검. ③ 이중절연 구조 등, 절연대 위 등 감전위험 없는 장소, 비접지방식 전로는 ①② 적용 제외. ④ 사용 전 누전차단기 작동상태 점검, 이상 시 즉시 보수·교환",
+      "조문 확인: 국가법령정보센터 산업안전보건기준에 관한 규칙 본문(lsiSeq=273603, 이전 세션에서 내려받은 본문 텍스트로 대조)"
+    ],
+    "legal_refs": [
+      "산업안전보건기준에 관한 규칙 제302조",
+      "산업안전보건기준에 관한 규칙 제304조"
+    ],
+    "sources": [
+      {
+        "title": "신발제조 공장 내 감전사고(재해사례, 2003.10.9.)",
+        "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=4254",
+        "publisher": "고용노동부"
+      },
+      {
+        "title": "산업안전보건기준에 관한 규칙 제302조(전기 기계·기구의 접지)·제304조(누전차단기에 의한 감전방지)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273603",
+        "publisher": "국가법령정보센터(법제처)"
+      }
+    ]
+  },
+  "post": {
+    "category": "accident_case",
+    "title": "만졌을 뿐인데 감전?",
+    "subtitle": "누전된 컨베이어 감전 사례와 접지·누전차단기",
+    "cover_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(330 330) scale(1.0)\"><path d=\"M-190.0 0 V90 M190.0 0 V90\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-220.0\" y=\"-30\" width=\"440\" height=\"40\" rx=\"20\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-210.0\" y=\"10\" width=\"420\" height=\"30\" rx=\"6\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-190.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-130.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-70.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-10.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"50.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"110.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"170.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><g transform=\"translate(-130.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(30.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(620 440) scale(1.0)\"><path d=\"M0 -60 V0 M-34 0 H34 M-22 14 H22 M-10 28 H10\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M520 360 H620 V380\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(760 440) scale(0.8)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-120\" width=\"40\" height=\"56\" rx=\"8\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-36\" r=\"14\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(840 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>",
+    "slides": [
+      {
+        "heading": "이런 사고가 있었어요",
+        "body": [
+          "2003년 8월, 신발 제조 작업장",
+          "접착제를 칠한 신발을 건조용 컨베이어에 올리다",
+          "안쪽으로 떨어진 신발 1개를 주우려던 순간"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(380 330) scale(1.0)\"><path d=\"M-190.0 0 V90 M190.0 0 V90\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-220.0\" y=\"-30\" width=\"440\" height=\"40\" rx=\"20\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-210.0\" y=\"10\" width=\"420\" height=\"30\" rx=\"6\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-190.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-130.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-70.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-10.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"50.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"110.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"170.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><g transform=\"translate(-130.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(30.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(470 440) scale(0.8)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(700 150) scale(0.7)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g><g transform=\"translate(140 120) scale(0.6)\"><path d=\"M0 -22 L6 -6 L22 0 L6 6 L0 22 L-6 6 L-22 0 L-6 -6Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "누전된 본체에 감전",
+        "body": [
+          "누전되는 컨베이어 본체에 닿아 감전",
+          "병원으로 옮겼지만 같은 날 숨졌어요",
+          "(2003.8. 사고, 고용노동부 재해사례)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(380 330) scale(1.0)\"><path d=\"M-190.0 0 V90 M190.0 0 V90\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-220.0\" y=\"-30\" width=\"440\" height=\"40\" rx=\"20\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-210.0\" y=\"10\" width=\"420\" height=\"30\" rx=\"6\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-190.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-130.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-70.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-10.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"50.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"110.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"170.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><g transform=\"translate(-130.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(300 410) scale(0.8)\"><path d=\"M10 -50 L-26 8 H0 L-12 52 L30 -10 H4 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(520 410) scale(0.8)\"><path d=\"M10 -50 L-26 8 H0 L-12 52 L30 -10 H4 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(720 160) scale(0.8)\"><path d=\"M0 -50 L48 36 H-48 Z\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -18 V8\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#22304A\"/></g></svg>"
+      },
+      {
+        "heading": "원인은?",
+        "body": [
+          "공개 사례로 확인되는 건 '본체 누전'까지",
+          "접지·차단기 여부 등 세부 원인은 나와 있지 않아요"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(330 330) scale(1.0)\"><path d=\"M-190.0 0 V90 M190.0 0 V90\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-220.0\" y=\"-30\" width=\"440\" height=\"40\" rx=\"20\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-210.0\" y=\"10\" width=\"420\" height=\"30\" rx=\"6\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-190.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-130.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-70.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-10.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"50.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"110.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"170.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><g transform=\"translate(-130.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><circle cx=\"720\" cy=\"230\" r=\"80\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M690 200 q30 -40 60 0 q0 30 -30 40 v20\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"720\" cy=\"300\" r=\"7\" fill=\"#22304A\"/></svg>"
+      },
+      {
+        "heading": "외함·철대는 접지",
+        "body": [
+          "금속제 외함·외피·철대는 접지(제302조①1호)",
+          "접지설비는 늘 점검, 이상 땐 보수·재설치(④)",
+          "※ 현행 규칙·사업주 의무, 이중절연 등 예외(②)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(330 330) scale(1.0)\"><path d=\"M-190.0 0 V90 M190.0 0 V90\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"12\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-220.0\" y=\"-30\" width=\"440\" height=\"40\" rx=\"20\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-210.0\" y=\"10\" width=\"420\" height=\"30\" rx=\"6\" fill=\"#868E96\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-190.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-130.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-70.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"-10.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"50.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"110.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><circle cx=\"170.0\" cy=\"-10\" r=\"12\" fill=\"#ADB5BD\" stroke=\"#22304A\" stroke-width=\"4\"/><g transform=\"translate(-130.0 -30) scale(0.9)\"><path d=\"M-50 0 V-30 Q-50 -50 -30 -50 H0 Q10 -30 40 -25 Q55 -22 55 0 Z\" fill=\"#F783AC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -5 H55\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M450 370 H620 V380\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(620 440) scale(1.2)\"><path d=\"M0 -60 V0 M-34 0 H34 M-22 14 H22 M-10 28 H10\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 130) scale(0.6)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "누전차단기 대상",
+        "body": [
+          "150V 초과 이동형·휴대형, 물기 있는 습윤장소 저압 기기",
+          "철판 위 등·임시배선 장소의 이동형·휴대형 기기",
+          "→ 감전방지용 누전차단기 설치(제304조①)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(260 420) scale(1.3)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-120\" width=\"40\" height=\"56\" rx=\"8\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-36\" r=\"14\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"440\" y=\"300\" width=\"140\" height=\"70\" rx=\"16\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M580 335 q60 0 80 60\" fill=\"none\" stroke=\"#22304A\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(780 130) scale(0.6)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "누전차단기 점검(제304조)",
+        "body": [
+          "사용 전 작동상태 점검, 이상 땐 보수·교환(제304조④)",
+          "설치 어려우면 작업 전 접지선·접속부 점검(②)",
+          "※ 이중절연 구조 등은 적용 제외(제304조③)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 420) scale(1.4)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-120\" width=\"40\" height=\"56\" rx=\"8\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-36\" r=\"14\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M300 330 m-50 -60 l20 20 M300 330 m50 -60 l-20 20\" fill=\"none\" stroke=\"#FF922B\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(620 300) scale(0.7)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"290\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"36\" rx=\"10\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-108\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -90 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -90 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-38\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -20 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -20 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"32\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 50 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 50 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 110) scale(0.5)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      },
+      {
+        "heading": "작업 전 체크",
+        "body": [
+          "□ 금속 외함·철대 접지 상태",
+          "□ 대상 기기엔 누전차단기, 사용 전 작동 점검",
+          "□ 찌릿함 등 이상 땐 사용 중지(※ 일반 안내)"
+        ],
+        "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 480\"><rect x=\"0\" y=\"0\" width=\"900\" height=\"480\" fill=\"#E3F5FF\"/><ellipse cx=\"450\" cy=\"460\" rx=\"440\" ry=\"48\" fill=\"#C9F0D9\"/><circle cx=\"80\" cy=\"70\" r=\"34\" fill=\"#FFF3B0\"/><path d=\"M770 70 q20 -30 45 0 q30 -5 30 22 q0 22 -30 22 h-50 q-25 0 -22 -22 q3 -20 27 -22z\" fill=\"#FFFFFF\"/><g transform=\"translate(300 290) scale(1.0)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"290\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"36\" rx=\"10\" fill=\"#74C0FC\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-108\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -90 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -90 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"-38\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 -20 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 -20 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-80\" y=\"32\" width=\"36\" height=\"36\" rx=\"8\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-72 50 l8 8 l14 -16\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-26 50 H80\" fill=\"none\" stroke=\"#ADB5BD\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(620 420) scale(0.8)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-120\" width=\"40\" height=\"56\" rx=\"8\" fill=\"#495057\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-36\" r=\"14\" fill=\"#FFD43B\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M668 380 H780 V376\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(780 430) scale(0.9)\"><path d=\"M0 -60 V0 M-34 0 H34 M-22 14 H22 M-10 28 H10\" fill=\"none\" stroke=\"#51CF66\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(470 110) scale(0.8)\"><circle r=\"38\" fill=\"#51CF66\" stroke=\"#22304A\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-16 0 L-4 13 L18 -12\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg>"
+      }
+    ],
+    "caption": "컨베이어 본체를 만졌을 뿐인데 감전될 수 있을까요?\n\n고용노동부가 공개한 재해사례(2003년)입니다. 신발 제조 작업장에서 접착제를 칠한 신발을 건조용 컨베이어에 올리던 근로자가, 안쪽으로 떨어진 신발을 주우려다 누전되는 컨베이어 본체에 닿아 감전됐고 같은 날 숨졌습니다. 공개된 사례에는 접지·누전차단기 설치 여부 등 세부 원인이 나와 있지 않습니다.\n\n아래는 현행 산업안전보건기준에 관한 규칙(사업주 의무) 기준입니다.\n- 제302조①1호·④: 누전 감전을 막기 위해 전기 기계·기구의 금속제 외함·외피·철대는 접지(그 밖의 접지 대상도 규정), 접지설비는 항상 점검하고 이상 시 즉시 보수·재설치(이중절연 구조 등은 ②에 따라 예외 가능)\n- 제304조①: 대지전압 150V 초과 이동형·휴대형 기기, 습윤장소의 저압 기기, 철판·철골 위 등 도전성 높은 장소와 임시배선 장소의 이동형·휴대형 기기에 감전방지용 누전차단기 설치\n- 제304조②④: 설치가 어려우면 작업 전 접지선 연결·접속부 점검, 사용 전 누전차단기 작동 점검 후 이상 시 즉시 보수·교환\n- 제304조③: 이중절연 등 보호 구조, 절연대 위 등 감전위험 없는 장소, 비접지방식 전로는 적용 제외\n\n※ 기기를 만졌을 때 찌릿함 등 이상이 느껴지면 사용을 멈추고 점검을 요청하세요(일반 안내). 세부 요건은 법령 원문을 확인하세요.\n\n출처:\n- 고용노동부 – 신발제조 공장 내 감전사고(재해사례)\n- 국가법령정보센터(법제처) – 산업안전보건기준에 관한 규칙\n\n개인이 운영하는 안전정보 공유 계정이며 소속 기관의 공식 입장과 무관합니다. 법령 해석의 최종 근거는 국가법령정보센터 원문입니다.",
+    "hashtags": [
+      "#누전",
+      "#감전예방",
+      "#접지",
+      "#누전차단기",
+      "#사고사례",
+      "#전기안전",
+      "#안전보건규칙"
+    ],
+    "sources": [
+      {
+        "title": "신발제조 공장 내 감전사고(재해사례, 2003.10.9.)",
+        "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=4254",
+        "publisher": "고용노동부"
+      },
+      {
+        "title": "산업안전보건기준에 관한 규칙 제302조(전기 기계·기구의 접지)·제304조(누전차단기에 의한 감전방지)",
+        "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=273603",
+        "publisher": "국가법령정보센터(법제처)"
+      }
+    ],
+    "legal_refs": [
+      "산업안전보건기준에 관한 규칙 제302조",
+      "산업안전보건기준에 관한 규칙 제304조"
+    ]
+  },
+  "review": {
+    "score": 91,
+    "passed": true,
+    "reviewer": "independent-subagent",
+    "issues": [
+      "6장 항 번호에 조 번호(제304조) 명시(반영)",
+      "4장 제302조④ 접지설비 점검·② 예외 추가(반영)",
+      "5장 습윤장소 요건 '물기 있는' 보완(반영)",
+      "표지·7장 접지선 연결 표현 수정(반영)",
+      "원문 연도 미기재(등록일·요일로 2003년 확인), 슬라이드 순서는 법령 연계 예방 구성 유지"
+    ],
+    "summary": "사고사례·법령 인용 정확, 원인 창작·적용 단정·개인정보 없음. 조 번호 표기 등 보완 후 합격"
+  }
+}
